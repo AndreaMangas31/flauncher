@@ -1,26 +1,9 @@
 {
-  "updatedAt": "2026-11-27T17:30:00+01:00",
+  "updatedAt": "2026-12-04T17:15:00+01:00",
   "items": [
     {
-      "title": "Las esposas cazadoras (temporada 2)",
-      "description": "Sophie y Margo vuelven a cruzarse entre secretos, cotilleo de pueblo rico y tensión entre ellas. Thriller con romance entre mujeres; los 8 episodios llegaron el 26 de noviembre.",
-      "platform": "Netflix",
-      "type": "serie",
-      "status": "estreno",
-      "imageUrl": "https://image.tmdb.org/t/p/w500/1HaPE9JjSjwQpXunsq5otOA8Hdj.jpg",
-      "packageName": "com.netflix.ninja"
-    },
-    {
-      "title": "15 pruebas de amor",
-      "description": "Comedia dramática francesa: Céline tiene que pasar un proceso de adopción para que la reconozcan como madre de la hija que espera su esposa, Nadia. Exclusiva de Filmin desde el 26 de noviembre.",
-      "platform": "Filmin",
-      "type": "película",
-      "status": "estreno",
-      "imageUrl": "https://image.tmdb.org/t/p/w500/sxSOsjndqxaLnyNCE2GzunoP6e5.jpg"
-    },
-    {
       "title": "Percy Jackson y los dioses del Olimpo (temporada 3)",
-      "description": "Percy sigue su misión entre dioses y monstruos. Hoy, 27 de noviembre, llegaron los episodios 3 y 4; dos más cada viernes hasta el 11 de diciembre.",
+      "description": "Percy y Thalia siguen río arriba y el grupo llega a San Francisco. Hoy, 4 de diciembre, llegaron los episodios 5 y 6; los dos últimos, el 11 de diciembre.",
       "platform": "Disney+",
       "type": "serie",
       "status": "en emisión",
@@ -28,48 +11,84 @@
       "packageName": "com.disney.disneyplus"
     },
     {
-      "title": "Style Wars",
-      "description": "Reality coreano de supervivencia de moda con 72 concursantes, retos y eliminaciones. Dos episodios cada miércoles; el final llega el 9 de diciembre.",
-      "platform": "Disney+",
+      "title": "Orgullo y prejuicio",
+      "description": "Nueva adaptación de Jane Austen con Emma Corrin como Elizabeth Bennet, Jack Lowden como Darcy y Olivia Colman como la señora Bennet. Los 6 episodios están disponibles desde el 3 de diciembre.",
+      "platform": "Netflix",
       "type": "serie",
-      "status": "en emisión",
-      "imageUrl": "https://image.tmdb.org/t/p/w500/huoiVrSJAd5TqqRYKCCMVbyvxQe.jpg",
-      "packageName": "com.disney.disneyplus"
+      "status": "estreno",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/aqJpnEB4Vo6ergqMD7Sc2G7T1pe.jpg",
+      "packageName": "com.netflix.ninja"
     },
     {
-      "title": "Blade Runner 2099",
-      "description": "Miniserie de ciencia ficción que continúa el universo de Blade Runner, con Michelle Yeoh y Hunter Schafer. Los 8 episodios están disponibles desde el 25 de noviembre.",
+      "title": "Selling Sunset (temporada 10)",
+      "description": "Vuelven las agentes inmobiliarias de lujo de Los Ángeles con sus mansiones, sus amistades rotas y su drama. Los 10 episodios llegaron hoy, 4 de diciembre.",
+      "platform": "Netflix",
+      "type": "serie",
+      "status": "estreno",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/wUtoD67q4BnRUwikUbT6M38d5oj.jpg",
+      "packageName": "com.netflix.ninja"
+    },
+    {
+      "title": "El plan del diablo: Dead Again",
+      "description": "Reality coreano de estrategia: concursantes encerrados una semana compitiendo en juegos mentales y alianzas. Los 14 episodios ya están completos (el último bloque llegó el 24 de noviembre).",
+      "platform": "Netflix",
+      "type": "serie",
+      "status": "estreno",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/2lJjsUrLjEsE5JFExjYLsuCyO83.jpg",
+      "packageName": "com.netflix.ninja"
+    },
+    {
+      "title": "Los anillos de poder (temporada 3)",
+      "description": "Fantasía en la Tierra Media: Sauron, los anillos y los reinos de elfos, enanos y hombres. La temporada está completa desde el 24 de noviembre, con los 8 episodios.",
       "platform": "Prime Video",
       "type": "serie",
       "status": "estreno",
-      "imageUrl": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
       "packageName": "com.amazon.amazonvideo.livingroom"
     },
     {
-      "title": "La edad dorada (temporada 4)",
-      "description": "Intrigas, rivalidades y escándalos de la alta sociedad neoyorquina del siglo XIX. Episodio nuevo cada lunes hasta el final, el 21 de diciembre.",
-      "platform": "HBO Max",
+      "title": "La joya sagrada (Sacred Jewel)",
+      "description": "K-drama de aventura y romance en el Goryeo de 1258: un grupo de guerreros busca una reliquia con poderes protectores, y un comandante se enamora de una princesa. Estreno exclusivo el 5 de diciembre.",
+      "platform": "Prime Video",
       "type": "serie",
-      "status": "en emisión",
-      "imageUrl": "https://image.tmdb.org/t/p/w500/o6F0N46WsVc43h6LVJtnvQiky0s.jpg"
+      "status": "estreno",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg",
+      "packageName": "com.amazon.amazonvideo.livingroom"
     },
     {
-      "title": "Overgeared",
-      "description": "Fantasía con aire de videojuego: un jugador sin suerte hereda la clase de un herrero legendario. El episodio 10 llega el domingo 29 de noviembre.",
+      "title": "Magic Knight Rayearth",
+      "description": "Nueva versión del clásico de CLAMP: tres chicas acaban en el mundo mágico de Céfiro y se convierten en guerreras mágicas. El episodio 10 llega el miércoles 9 de diciembre.",
       "platform": "Crunchyroll",
       "type": "serie",
       "status": "en emisión",
-      "imageUrl": "https://image.tmdb.org/t/p/w500/94GLmulA9qVGsuo9kLpVKi01E2Z.jpg",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/ypWyKHE9Db1y81lMvyRTjDJMAO0.jpg",
       "packageName": "com.crunchyroll.crunchyroid"
     },
     {
-      "title": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
-      "description": "Comedia romántica de fantasía: una bruja recibe el encargo de preparar un filtro de amor... para el chico que le gusta. El episodio 9 llega el 30 de noviembre.",
+      "title": "A Tale of the Secret Saint",
+      "description": "Fantasía: una chica que fue una santa legendaria en otra vida se reencarna y entra en una orden de caballeros sin revelar sus poderes. El episodio 11 llega el sábado 5 de diciembre.",
       "platform": "Crunchyroll",
       "type": "serie",
       "status": "en emisión",
-      "imageUrl": "https://image.tmdb.org/t/p/w500/jBb1VBvfCdM6HXeMANGDkzu99Kx.jpg",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/1ETsQwBbwtaPN9SeczbQzg2mo0n.jpg",
       "packageName": "com.crunchyroll.crunchyroid"
+    },
+    {
+      "title": "Black Clover (temporada 2)",
+      "description": "Asta, el chico sin magia, sigue luchando por ser Rey Mago junto a los Toros Negros. Episodio nuevo cada sábado: el 10 llega el 5 de diciembre.",
+      "platform": "Crunchyroll",
+      "type": "serie",
+      "status": "en emisión",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/uZUtoVChBGhNj9OfrM2LYpwBm8E.jpg",
+      "packageName": "com.crunchyroll.crunchyroid"
+    },
+    {
+      "title": "Todas las criaturas grandes y pequeñas (temporada 7)",
+      "description": "Serie amable de un veterinario en los valles de Yorkshire, con animales, vecinos y mucha calidez. Los 7 episodios están en Filmin desde el 1 de diciembre.",
+      "platform": "Filmin",
+      "type": "serie",
+      "status": "estreno",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/hchdfgmviL9qzJ3OVd0LOkh1b5F.jpg"
     }
   ]
 }
