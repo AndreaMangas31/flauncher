@@ -1,14 +1,41 @@
 {
-  "updatedAt": "2026-12-04T17:15:00+01:00",
+  "updatedAt": "2026-12-07T18:30:00+01:00",
   "items": [
     {
       "title": "Percy Jackson y los dioses del Olimpo (temporada 3)",
-      "description": "Percy y Thalia siguen río arriba y el grupo llega a San Francisco. Hoy, 4 de diciembre, llegaron los episodios 5 y 6; los dos últimos, el 11 de diciembre.",
+      "description": "Fantasía y mitología griega. El viernes 11 de diciembre llegan los episodios 7 y 8, y con ellos se completa la temporada.",
       "platform": "Disney+",
       "type": "serie",
       "status": "en emisión",
       "imageUrl": "https://image.tmdb.org/t/p/w500/zVcpkAw47UmTd2AXIhl3gOpeguT.jpg",
       "packageName": "com.disney.disneyplus"
+    },
+    {
+      "title": "Solo asesinatos en Londres (temporada 6)",
+      "description": "Charles, Oliver y Mabel se van a Londres a investigar un nuevo caso. El martes 8 llegan los dos primeros episodios; el resto, cada martes.",
+      "platform": "Disney+",
+      "type": "serie",
+      "status": "estreno",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
+      "packageName": "com.disney.disneyplus"
+    },
+    {
+      "title": "Style Wars",
+      "description": "Reality coreano de moda. El miércoles 9 de diciembre salen los episodios 9 y 10, que cierran la temporada.",
+      "platform": "Disney+",
+      "type": "serie",
+      "status": "en emisión",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/huoiVrSJAd5TqqRYKCCMVbyvxQe.jpg",
+      "packageName": "com.disney.disneyplus"
+    },
+    {
+      "title": "El intercambio navideño",
+      "description": "Comedia navideña sueca: dos hermanas intercambian sus vidas antes de Navidad. Freddie es lesbiana, y en el cambio también entran las relaciones de las dos. Está en Netflix desde el 12 de noviembre.",
+      "platform": "Netflix",
+      "type": "película",
+      "status": "estreno",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/9kHrUoPF2rl5Hj0QMquAy3xznXT.jpg",
+      "packageName": "com.netflix.ninja"
     },
     {
       "title": "Orgullo y prejuicio",
@@ -21,7 +48,7 @@
     },
     {
       "title": "Selling Sunset (temporada 10)",
-      "description": "Vuelven las agentes inmobiliarias de lujo de Los Ángeles con sus mansiones, sus amistades rotas y su drama. Los 10 episodios llegaron hoy, 4 de diciembre.",
+      "description": "Vuelven las agentes inmobiliarias de lujo de Los Ángeles con sus mansiones, sus amistades rotas y su drama. Los 10 episodios llegaron el 4 de diciembre.",
       "platform": "Netflix",
       "type": "serie",
       "status": "estreno",
@@ -29,30 +56,21 @@
       "packageName": "com.netflix.ninja"
     },
     {
-      "title": "El plan del diablo: Dead Again",
-      "description": "Reality coreano de estrategia: concursantes encerrados una semana compitiendo en juegos mentales y alianzas. Los 14 episodios ya están completos (el último bloque llegó el 24 de noviembre).",
-      "platform": "Netflix",
-      "type": "serie",
-      "status": "estreno",
-      "imageUrl": "https://image.tmdb.org/t/p/w500/2lJjsUrLjEsE5JFExjYLsuCyO83.jpg",
-      "packageName": "com.netflix.ninja"
-    },
-    {
-      "title": "Los anillos de poder (temporada 3)",
-      "description": "Fantasía en la Tierra Media: Sauron, los anillos y los reinos de elfos, enanos y hombres. La temporada está completa desde el 24 de noviembre, con los 8 episodios.",
+      "title": "La joya sagrada (Sacred Jewel)",
+      "description": "K-drama de aventura y romance en el Goryeo de 1258: un grupo de guerreros busca una reliquia con poderes protectores. Ya están los episodios 1 y 2; el 3 y el 4 salen el sábado 12 y el domingo 13.",
       "platform": "Prime Video",
       "type": "serie",
-      "status": "estreno",
-      "imageUrl": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
+      "status": "en emisión",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg",
       "packageName": "com.amazon.amazonvideo.livingroom"
     },
     {
-      "title": "La joya sagrada (Sacred Jewel)",
-      "description": "K-drama de aventura y romance en el Goryeo de 1258: un grupo de guerreros busca una reliquia con poderes protectores, y un comandante se enamora de una princesa. Estreno exclusivo el 5 de diciembre.",
+      "title": "Maxton Hall: Un mundo entre nosotros (temporada 3)",
+      "description": "Última temporada del romance entre Ruby y James en un internado británico. El miércoles 9 llegan los episodios 1 y 2; los 3 y 4, el 16, y el final (5 y 6), el 23.",
       "platform": "Prime Video",
       "type": "serie",
       "status": "estreno",
-      "imageUrl": "https://image.tmdb.org/t/p/w500/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/h1X7VtPppkZpx7eLeyyHpacaDo8.jpg",
       "packageName": "com.amazon.amazonvideo.livingroom"
     },
     {
@@ -65,30 +83,13 @@
       "packageName": "com.crunchyroll.crunchyroid"
     },
     {
-      "title": "A Tale of the Secret Saint",
-      "description": "Fantasía: una chica que fue una santa legendaria en otra vida se reencarna y entra en una orden de caballeros sin revelar sus poderes. El episodio 11 llega el sábado 5 de diciembre.",
-      "platform": "Crunchyroll",
-      "type": "serie",
-      "status": "en emisión",
-      "imageUrl": "https://image.tmdb.org/t/p/w500/1ETsQwBbwtaPN9SeczbQzg2mo0n.jpg",
-      "packageName": "com.crunchyroll.crunchyroid"
-    },
-    {
       "title": "Black Clover (temporada 2)",
-      "description": "Asta, el chico sin magia, sigue luchando por ser Rey Mago junto a los Toros Negros. Episodio nuevo cada sábado: el 10 llega el 5 de diciembre.",
+      "description": "Asta, el chico sin magia, sigue luchando por ser Rey Mago junto a los Toros Negros. El episodio 11 sale el sábado 12 de diciembre.",
       "platform": "Crunchyroll",
       "type": "serie",
       "status": "en emisión",
       "imageUrl": "https://image.tmdb.org/t/p/w500/uZUtoVChBGhNj9OfrM2LYpwBm8E.jpg",
       "packageName": "com.crunchyroll.crunchyroid"
-    },
-    {
-      "title": "Todas las criaturas grandes y pequeñas (temporada 7)",
-      "description": "Serie amable de un veterinario en los valles de Yorkshire, con animales, vecinos y mucha calidez. Los 7 episodios están en Filmin desde el 1 de diciembre.",
-      "platform": "Filmin",
-      "type": "serie",
-      "status": "estreno",
-      "imageUrl": "https://image.tmdb.org/t/p/w500/hchdfgmviL9qzJ3OVd0LOkh1b5F.jpg"
     }
   ]
 }
